@@ -1,0 +1,2 @@
+-- Car Rental System - schema + demo data (MySQL / MariaDB)
+-- Import:  mysql -u root < car_rental.sql
